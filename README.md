@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Cyber+Security+Enthusiast;Learning+%7C+Building+%7C+Growing;Exploring+the+World+of+Technology;Securing+Tomorrow+%F0%9F%94%90" />
 </p><p align="center">
   <img src="https://komarev.com/ghpvc/?username=720724117053&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
-</p>---
+</p>
 
 
  About Me
@@ -19,7 +19,7 @@ I'm a third-year BE Cyber Security student with a strong academic foundation, ma
 
 ✨ Learning continuously, coding consistently, and growing professionally.
 
----
+
 
 🛠️ Tech Stack
 
@@ -36,7 +36,6 @@ I'm a third-year BE Cyber Security student with a strong academic foundation, ma
 - Network Security
 - Digital Forensics
 
----
 
 🚀 My Projects
 
@@ -48,7 +47,6 @@ Blockchain-based cryptocurrency fraud identification and suspect wallet analysis
 - Cryptocurrency Fraud Detection
 - Cyber Security
 
----
 
 📊 GitHub Statistics
 
@@ -57,7 +55,7 @@ Blockchain-based cryptocurrency fraud identification and suspect wallet analysis
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=720724117053&theme=tokyonight&hide_border=true" width="48%" />
 </p><p align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=720724117053&layout=compact&theme=tokyonight&hide_border=true" />
-</p>---
+</p>
 
 🌐 Connect With Me
 
@@ -68,7 +66,7 @@ Blockchain-based cryptocurrency fraud identification and suspect wallet analysis
 <a href="https://www.linkedin.com/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-</p>---
+</p>
 
 <h3 align="center">✨ Learning Today, Securing Tomorrow! ✨</h3><p align="center">
 💻 Learn • 🔐 Secure • 🚀 Innovate
