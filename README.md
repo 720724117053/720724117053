@@ -71,3 +71,21 @@ Blockchain-based cryptocurrency fraud identification and suspect wallet analysis
 <h3 align="center">✨ Learning Today, Securing Tomorrow! ✨</h3><p align="center">
 💻 Learn • 🔐 Secure • 🚀 Innovate
 </p>
+
+<h1 align="center">💻 My Coding Repositories</h1><p align="center">
+  <i>Practice • Problem Solving • Projects</i>
+</p><hr><h3 align="center">🚀 My Repositories</h3><p align="center">
+  <a href="YOUR_C_REPO_LINK">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=720724117053&repo=coding&theme=tokyonight" />
+  </a>
+  <a href="YOUR_JAVA_REPO_LINK">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=720724117053&repo=java-demo-code&theme=tokyonight" />
+  </a>
+</p><p align="center">
+  <a href="YOUR_PYTHON_REPO_LINK">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=720724117053&repo=Leet-Code&theme=tokyonight" />
+  </a>
+  <a href="YOUR_PROJECT_REPO_LINK">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=720724117053&repo=Cryptotrace&theme=tokyonight" />
+  </a>
+</p>
